@@ -1,0 +1,78 @@
+{
+  "keywords": [
+    "Business & Economy",
+    "Business",
+    "Economy",
+    "Company",
+    "Corporate",
+    "Revenue",
+    "Profit",
+    "Trade",
+    "Finance",
+    "Bank",
+    "business",
+    "economy",
+    "company",
+    "corporate",
+    "revenue",
+    "profit",
+    "industry",
+    "trade",
+    "ceo",
+    "retail",
+    "tax",
+    "finance",
+    "deal",
+    "export",
+    "bank",
+    "gdp",
+    "inflation",
+    "rbi",
+    "enterprise",
+    "Gold & Commodities",
+    "Gold",
+    "Silver",
+    "Commodity",
+    "Rupee",
+    "Oil",
+    "Crude",
+    "gold",
+    "silver",
+    "commodity",
+    "commodities",
+    "rupee",
+    "oil",
+    "crude",
+    "metal",
+    "bullion",
+    "mcx",
+    "jewellery"
+  ],
+  "selected_topics": [
+    "Business & Economy",
+    "Gold & Commodities"
+  ],
+  "feeds": [
+    {
+      "name": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/news/rssfeeds/1715249553.cms"
+    },
+    {
+      "name": "Livemint Markets",
+      "url": "https://www.livemint.com/rss/markets"
+    },
+    {
+      "name": "BBC Business",
+      "url": "http://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/rss"
+    },
+    {
+      "name": "The Hindu - Sci-Tech",
+      "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss"
+    }
+  ],
+  "articles_per_feed": 12
+}

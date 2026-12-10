@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+config/users.json
+config/reset_otps.json
+config/engagements.json
+
+personalized-news-aggregator
